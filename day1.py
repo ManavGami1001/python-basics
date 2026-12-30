@@ -5,7 +5,7 @@ day = day.title()
 
 print("Today is", day)
 
-fstr = input("enter a string: ")
+fstr = input("enter a stri: ")
 fstr = fstr.capitalize()
 
 print(f"Today is {day} and we are practicing F-strings: {fstr}")
